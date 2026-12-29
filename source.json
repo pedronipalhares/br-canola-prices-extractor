@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Canola prices",
+  "hosts": [
+    "www.agrolink.com.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_canola_prices",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_CANOLA_PRICES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
